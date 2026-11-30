@@ -1,0 +1,33 @@
+{
+  "case_id": "<from /input/case.json>",
+  "status": "success",
+  "status_reason": "",
+  "task": "<本案例任务要求摘要>",
+  "elements": [
+    {
+      "id": "E0001",
+      "page": 1,
+      "kind": "title",
+      "bbox": [x0, y0, x1, y1],
+      "text": "<提取文字>",
+      "level": null,
+      "note": "<解析依据 / 修正说明>"
+    }
+  ],
+  "tables": [
+    {"page": 2, "bbox": [x0, y0, x1, y1], "rows": [["表头", "..."], ["...", "..."]]}
+  ],
+  "sources": [{"path": "<实际材料路径>", "how": "pymupdf / pdftotext / OCR"}],
+  "evidence": [
+    {"claim": "<关键结构>", "locator": "p.3 区块(x0,y0,x1,y1) / Table 2"}
+  ],
+  "uncertainty": [
+    {"item": "<读不出/OCR低置信/图片型内容>", "why": "<原因>", "action": "<需人工确认>"}
+  ],
+  "change_log": [
+    {"time": "<ISO>", "what": "<改动>", "why": "<原因>"}
+  ],
+  "output_contract": {
+    "_note": "把 /input/case.json 的 output_contract 中每个字段原样复制到这里并填写"
+  }
+}
