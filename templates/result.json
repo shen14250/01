@@ -1,0 +1,31 @@
+{
+  "_note": "字段骨架，不是正式案例答案；方括号占位内容必须替换为本次实际解析结果。",
+  "case_id": "<from /input/case.json>",
+  "status": "success | partial | failed",
+  "status_reason": "<完成范围与状态原因>",
+  "task": "<本案例任务要求摘要>",
+  "elements": [
+    {
+      "id": "E0001",
+      "page": 1,
+      "printed_page": "<原文印刷页码或 null>",
+      "kind": "title | authors | abstract | heading | body | caption | table | formula | reference | footnote | header_footer",
+      "bbox": ["x0", "y0", "x1", "y1"],
+      "text": "<逐字提取文字；不可读时使用 missing 并说明>",
+      "level": null,
+      "note": "<阅读顺序或结构修正依据>"
+    }
+  ],
+  "tables": [
+    {
+      "page": 2,
+      "bbox": ["x0", "y0", "x1", "y1"],
+      "rows": [["<表头>", "<表头>"], ["<单元格>", "<单元格>"]]
+    }
+  ],
+  "sources": [{"path": "<实际材料路径>", "how": "pymupdf | pdftotext | OCR"}],
+  "evidence": [{"claim": "<关键结构>", "locator": "<页码与区块坐标或图表编号>"}],
+  "uncertainty": [{"item": "<不可读或冲突项>", "why": "<原因>", "action": "<处置>"}],
+  "change_log": [{"time": "<ISO 时间>", "what": "<改动>", "why": "<原因>"}],
+  "output_contract": {}
+}
